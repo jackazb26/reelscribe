@@ -1,0 +1,26 @@
+# Personal transcripts — keep local, never publish
+transcripts/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+
+# Whisper model caches / downloads
+*.bin
+*.pt
+*.onnx
+models/
+.cache/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
